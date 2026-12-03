@@ -1,6 +1,6 @@
 # Dados do TCC: análise automatizada de Termos de Uso e Políticas de Privacidade de jogos mobile em relação ao ECA Digital
 
-Material de apoio do trabalho **"Análise Automatizada dos Termos de Uso e Políticas de Privacidade de Jogos Mobile em Relação ao ECA Digital"**, de William Haruo Yoshida, com orientação de Tafarel Rocha da Silva e Thiago Adriano Coleti (Ciência da Computação, UENP, Bandeirantes-PR).
+Material de apoio do trabalho **"Análise Automatizada dos Termos de Uso e Políticas de Privacidade de Jogos Mobile em Relação ao ECA Digital"**, de William Haruo Yoshida, com orientação de Tafarel Rocha da Silva (Ciência da Computação, UENP, Bandeirantes-PR).
 
 O trabalho compara 86 *cases* do ToS;DR, selecionados por sua relação com o ECA Digital (Lei 15.211/2025), com os documentos de 20 jogos mobile, usando um *bi-encoder* e um *cross-encoder*, e atribui a cada jogo uma nota de A a E pela fórmula do ToS;DR. Estes arquivos permitem conferir qual *case* está ligado a qual artigo e recalcular as notas.
 
